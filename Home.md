@@ -109,6 +109,11 @@ Powershell
 Stop-Service -Name "MeChatConsumer"
 ``````
 
+NSSM
+`````
+nssm stop MeChatConsumer
+`````
+
 #### 6. Remove service
 ``````
 nssm remove MeChatConsumer confirm
